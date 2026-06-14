@@ -13,32 +13,47 @@
 
 ---
 
-## 🇵🇭 Screenshots
+## 📸 Screenshots
 
 <div align="center">
-
-<img src="readme/festival-home.png" alt="Home Screen" width="300" style="border-radius: 10px;" />
-<br/>
-<sub>🏠 Home Screen — Entry point of the application welcoming festival attendees.</sub>
-
-<br/><br/>
-
-<img src="readme/festival-register.png" alt="Registration Screen" width="300" style="border-radius: 10px;" />
-<br/>
-<sub>📝 Registration — Attendees fill in their details to register for the food festival.</sub>
-
-<br/><br/>
-
-<img src="readme/festival-login.png" alt="Login Screen" width="300" style="border-radius: 10px;" />
-<br/>
-<sub>🔐 Login — Secure login screen for registered users and administrators.</sub>
-
-<br/><br/>
-
-<img src="readme/festival-admin.png" alt="Admin Panel" width="300" style="border-radius: 10px;" />
-<br/>
-<sub>🛠️ Admin Panel — Manage registrations and oversee festival attendee records.</sub>
-
+<table border="0" style="border: none; border-collapse: collapse;">
+  <tr>
+    <td align="center" style="border: none; padding: 8px;">
+      <img src="readme/festival-home.png" alt="Home Screen" width="180" height="320" style="border-radius: 10px; object-fit: cover;" />
+      <br/>
+      <sub>🏠 Home Screen</sub>
+    </td>
+    <td align="center" style="border: none; padding: 8px;">
+      <img src="readme/festival-register.png" alt="Registration Screen" width="180" height="320" style="border-radius: 10px; object-fit: cover;" />
+      <br/>
+      <sub>📝 Registration</sub>
+    </td>
+    <td align="center" style="border: none; padding: 8px;">
+      <img src="readme/festival-login.png" alt="Login Screen" width="180" height="320" style="border-radius: 10px; object-fit: cover;" />
+      <br/>
+      <sub>🔐 Login</sub>
+    </td>
+    <td align="center" style="border: none; padding: 8px;">
+      <img src="readme/festival-admin.png" alt="Admin Panel" width="180" height="320" style="border-radius: 10px; object-fit: cover;" />
+      <br/>
+      <sub>🛠️ Admin Panel</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" style="border: none; padding: 8px;">
+      <sub>Entry point of the application welcoming festival attendees.</sub>
+    </td>
+    <td align="center" style="border: none; padding: 8px;">
+      <sub>Attendees fill in their details to register for the food festival.</sub>
+    </td>
+    <td align="center" style="border: none; padding: 8px;">
+      <sub>Secure login screen for registered users and administrators.</sub>
+    </td>
+    <td align="center" style="border: none; padding: 8px;">
+      <sub>Manage registrations and oversee festival attendee records.</sub>
+    </td>
+  </tr>
+</table>
 </div>
 
 ---
